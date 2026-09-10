@@ -1,16 +1,50 @@
 # Python
-.venv/
 __pycache__/
-*.pyc
-*.egg-info/
-dist/
+*.py[oc]
+*.pyd
 build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.Python
 
-# Agent artifacts (private — never commit)
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Agent runtime files (single AGENTS.md is the source of truth)
 .agent/
+.agents/
 CLAUDE.md
 GEMINI.md
-AGENTS.md
 VIBE.md
 COPILOT.md
-.agents/
+MEMORY.md
+AGENT.md
+
+# Local state
+scratch/
+temp/
+output.txt
+logs/
+*XDG_STATE_HOME*
